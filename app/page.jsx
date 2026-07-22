@@ -11,7 +11,6 @@ import TrustSection from "@/components/homes/tech-501/TrustSection";
 import WhatsAppCTA from "@/components/homes/tech-501/WhatsAppCTA";
 import Footer from "@/components/footers/tech-501/Footer";
 
-
 export const metadata = {
   title: "Tech-501 | Electronics Store Pakistan",
   description:

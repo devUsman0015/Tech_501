@@ -125,6 +125,12 @@ export default function RootLayout({ children }) {
           href="https://fonts.cdnfonts.com/css/helvetica-neue-55"
           rel="stylesheet"
         />
+        {/* Tech-501 Chatbot Widget */}
+        <script
+          src="http://localhost:3000/widget.js"
+          data-client-id="c2be5f96-b762-4d62-b50f-bf4848cdc151"
+          async
+        ></script>
       </head>
       <body>
         <div id="wrapper">
